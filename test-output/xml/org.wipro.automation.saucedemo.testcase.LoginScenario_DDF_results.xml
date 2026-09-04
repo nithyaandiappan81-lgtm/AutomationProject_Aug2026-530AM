@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Default test"
+           tests="3"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="4.487">
+    <properties></properties>
+
+
+
+            <testcase
+                name="tc01_validate_login_functionality_with_valid_data"
+                time="2.363"
+                classname="org.wipro.automation.saucedemo.testcase.LoginScenario_DDF">
+            </testcase>
+            <testcase
+                name="tc01_validate_login_functionality_with_valid_data"
+                time="1.870"
+                classname="org.wipro.automation.saucedemo.testcase.LoginScenario_DDF">
+            </testcase>
+            <testcase
+                name="tc01_validate_login_functionality_with_valid_data"
+                time="0.254"
+                classname="org.wipro.automation.saucedemo.testcase.LoginScenario_DDF">
+            </testcase>
+</testsuite>

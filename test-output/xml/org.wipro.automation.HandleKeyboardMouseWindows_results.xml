@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="2"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="13.600">
+    <properties></properties>
+
+
+
+            <testcase
+                name="handleFrames"
+                time="3.810"
+                classname="org.wipro.automation.HandleKeyboardMouseWindows">
+            </testcase>
+            <testcase
+                name="handleAlert"
+                time="9.790"
+                classname="org.wipro.automation.HandleKeyboardMouseWindows">
+            </testcase>
+</testsuite>
